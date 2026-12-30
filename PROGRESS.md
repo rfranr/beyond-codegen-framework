@@ -1,5 +1,14 @@
 # Progress log
 
+## 2026-12-30 — Structured functional specification feasibility reviewed
+
+- Review [micro-social experiment fde5240](https://github.com/rfranr/micro-social/blob/fde52404b856d43381cebfdda9a23a6dc4260baf/experiments/structured-functional-specification/REPORT.md): four artifacts (80 lines), two Gherkin scenarios parsed, five CEL transition cases evaluated and eight bidirectional StrictDoc relationships checked according to the report. Source and requirements reviewed; execution not independently repeated.
+- Record Gherkin (scenarios) and YAML + CEL (general constraints) as complementary provisional candidates, not mandatory dependencies. StrictDoc remains the first traceability candidate; Quint is optional when justified.
+- Track outstanding checks in [Experiment 001](experiments/001-social-microcommunities/README.md#remaining-verification): direct links to authoritative documents, duplicate scenarios, navigation, annotation burden, bidirectional impact detection, semantic consistency and derived implementation tests.
+- Proceed with real functional slices and manual impact review where necessary rather than expanding tooling or waiting for every framework question to be resolved. Readiness remains specific to the behavior and agreed acceptance criteria.
+
+---
+
 ## 2026-12-30 — First traceability candidate and lightweight modeling
 
 - Record StrictDoc as the first provisional traceability candidate, not an adopted dependency. Its [minimal experiment](https://github.com/rfranr/beyond-codegen-framework/blob/a223d425b954d7372ad39427d4a3d3b26e2e60a3/experiments/strictdoc.md) reported direct bidirectional Markdown-to-Quint range links; model changes were not detected as impact warnings, and semantic consistency was not established.
