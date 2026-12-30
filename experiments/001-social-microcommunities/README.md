@@ -25,6 +25,19 @@ The [micro-social v1.0 functional analysis baseline](https://github.com/rfranr/m
 
 The functional definition and domain modeling activities are therefore already underway. The structured representation, bidirectional functional-to-specification mapping, derived test specifications, optional formal specifications, implementation and conformance evidence are not yet established. No DSL, architecture, technology stack or formal technique has been selected. The baseline does not imply implementation readiness.
 
+## Isolated traceability evaluation
+
+[Experiment 002 — Bidirectional traceability with OpenFastTrace](../002-bidirectional-traceability/)
+uses the accepted capability-composition slice (RF-014, RN-009/010/012, DD-003).
+Its Markdown/Gherkin/Quint fixtures, CLI runner and actual TC-01–12 evidence are
+isolated on micro-social's `experiment/openfasttrace` branch at
+`fae3467aecfc5e315729cd2cff74c78c240b214f`. Native Markdown/Gherkin links and
+revision/coverage diagnostics were demonstrated; direct Quint import, automatic
+content-change diagnosis and semantic consistency were not. The recommendation
+is further investigation, not adoption. These are non-normative experimental
+representations, not a selected DSL, approved acceptance suite or implementation
+readiness decision; the functional baseline and open questions remain unchanged.
+
 ## Next proposed activities
 
 Continue refining the functional definition and domain models while experimenting with a traceable DSL or equivalent structured representation. Identify a coherent functional scope for the first proof of concept and the open questions relevant to it. Modeling and verification can uncover new questions and feed back into the functional definition; unrelated unresolved questions need not block these activities. Implementation of affected behavior remains subject to sufficient modeling and agreed acceptance criteria. No project-wide sequential phase gate or new artifact format has been adopted.

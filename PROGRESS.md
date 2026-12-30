@@ -1,5 +1,33 @@
 # Progress log
 
+## 2026-12-30 — Experiment 002: OpenFastTrace evaluation
+
+- Scope: isolated CLI evaluation of bidirectional traceability, change impact and
+  consistency management for micro-social's accepted capability-composition slice.
+  [Experiment 002](experiments/002-bidirectional-traceability/) records criteria,
+  all TC-01–12 outcomes, limitations, conventions and minimal-alternative comparison.
+- Clean initial defaults/remotes checked; new branches created from framework
+  `e1c1fe051cc079e6ba12de08b0be21feedff60fe` and micro-social
+  `94e0f998ca3de3f300a056b5636c6b7f05609b5f`. beyond-codegen was consulted read-only.
+- Concrete fixture/runner: `aee29070df825fd3fdcaf86c5016e1dcf8fa75a2`;
+  results/evidence: `fae3467aecfc5e315729cd2cff74c78c240b214f`, published on
+  micro-social `experiment/openfasttrace`. Exact versioned setup, 33 checked CLI
+  invocations, expected negative results and native reports are retained there.
+- Observed: native Markdown/Gherkin bidirectional and many-to-many links, stale
+  revisions, orphan diagnostics and transitive coverage defects. Full scope fails
+  with missing model coverage because stock CLI ignores `.qnt`; a separately
+  labelled supported-artifact filter passes. Content edits without revisions and
+  unoriginated scenarios are not diagnosed; semantic consistency is not checked.
+- Recommendation: investigate further, not adopt/extend now. API path matcher
+  configuration is an unexecuted possibility, not a secretly supplied adapter.
+  The conceptual fingerprint/Git alternative was compared, not implemented.
+- No approved methodology, functional baseline, open question, application
+  architecture, implementation or readiness criterion was changed. Tooling audit
+  risk and unsupported capabilities are explicit. Maintainer remains decision
+  authority. Experimental branches are not merged or force-pushed.
+
+---
+
 ## 2026-12-30 — Conceptual flow diagram
 
 - Add a Mermaid diagram to the README to visualize the agreed iterative development flow, including feedback, optional formal specification and implementation conformance. The arrows do not prescribe a project-wide sequence; no new methodology or readiness criteria were adopted.

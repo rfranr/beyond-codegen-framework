@@ -9,3 +9,4 @@ For each experiment, record an identifier, objective, framework version, status,
 | ID | Experiment | Framework | Status |
 | --- | --- | --- | --- |
 | 001 | [Social Microcommunities](001-social-microcommunities/) | v0.2 provisional | Functional baseline recorded; problem modeling in progress |
+| 002 | [Bidirectional traceability with OpenFastTrace](002-bidirectional-traceability/) | v0.2 provisional | CLI evaluation executed; partial traceability support, limitations recorded; investigate further |
