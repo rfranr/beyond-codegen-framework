@@ -1,11 +1,11 @@
 # Experiments
 
-Each experiment is a concrete application of a specific framework version. Experiments provide evidence about both the product hypothesis and the methodology.
+Each experiment is a concrete application of a specific framework version. Experiments provide evidence about top-down modeling, traceability, verification, implementation and functional evolution. Business viability is not evaluated here.
 
-For each experiment, record an identifier, objective, framework version, status, hypotheses, evidence, decisions, applied phases, metrics and retrospective. Keep sensitive participant data outside this public repository.
+For each experiment, record an identifier, objective, framework version, status, functional definition, structured specification and models, verification artifacts, implementation reference, decisions, conformance evidence, change history, metrics and methodology feedback as applicable. Keep sensitive data outside this public repository.
 
 ## Registry
 
 | ID | Experiment | Framework | Status |
 | --- | --- | --- | --- |
-| 001 | [Social Microcommunities](001-social-microcommunities/) | v0.1 provisional | Discovery, not validated |
+| 001 | [Social Microcommunities](001-social-microcommunities/) | v0.2 provisional | Awaiting functional definition |

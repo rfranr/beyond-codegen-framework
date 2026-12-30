@@ -2,36 +2,45 @@
 
 ## Scope and authority
 
-These rules apply throughout the repository. The framework is experimental. The human maintainer is the decision authority for methodology, architecture, scope, phase transitions and acceptance criteria.
+These rules apply throughout the repository. The framework is experimental. The human maintainer is the decision authority for methodology, scope, functional decisions, architecture, phase transitions and acceptance criteria.
 
-- Read README.md, PROGRESS.md, CHANGELOG.md and the relevant phase and experiment records before starting work.
+- Read README.md, PROGRESS.md, CHANGELOG.md and relevant activity and experiment records before starting work.
+- Limit framework work to top-down software development starting from functional definition. Business discovery, market research and commercial validation are separate responsibilities.
 - Treat confirmed human decisions as authoritative. Proposals are not approvals.
-- Do not silently modify the lifecycle, introduce tools or patterns as mandatory, expand scope or proceed through a phase gate without explicit human approval.
+- Do not silently expand scope, modify the conceptual process, mandate a DSL, language, tool, architecture or formal technique, or introduce functional behavior without explicit human approval.
 - Investigate and propose alternatives; identify unresolved choices and trade-offs.
 - Keep reusable methodology separate from experiment-specific artifacts.
-- Preserve existing records; amend them transparently rather than rewriting history.
+- Preserve historical records; correct superseded decisions transparently.
 
-## Evidence and traceability
+## Specification and traceability
 
-- Label statements as observation, hypothesis, inference, decision or unknown.
-- Record sources, dates, methods and limitations. Distinguish user-reported facts from independently verified evidence.
-- Never fabricate interviews, competitive research, measurements, approvals, tests or citations.
-- Record hypotheses and criteria before executing tests where practicable.
-- For each decision, link the supporting evidence and who authorized it.
-- Treat AI-generated output as a proposal until independently checked; it is not empirical customer evidence.
-- Record failed, inconclusive and negative results as seriously as positive results.
+- Keep functional definition in natural language as the starting point. Identify ambiguity, contradictions and missing decisions; do not silently resolve them.
+- Make the relationship between functional requirements and their DSL or equivalent structured representation explicit and bidirectional.
+- Develop domain models and structured specifications together when useful; do not enforce an artificial order between them.
+- Derive test specifications from the structured representation. Introduce formal specifications when justified and approved, not by default.
+- Identify the source, dependencies and version of each relevant artifact; distinguish proposed behavior from accepted behavior.
+- Do not treat generated tests as proof of correctness. Record what was actually checked, how it was checked and what remains unverified.
+- Keep verification independent of implementation claims where practicable.
+- Never fabricate tests, conformance results, measurements or approvals.
+
+## Implementation and evolution
+
+- Implement only once the problem is sufficiently modeled and the relevant acceptance criteria are agreed.
+- Do not introduce behavior, change functional semantics or remove requirements solely at the implementation layer.
+- For functional additions, modifications or removals, first assess impact on the functional definition, then on linked specifications, models, tests, optional formal artifacts and implementation. Update or retire affected artifacts and rerun relevant checks.
+- Record any deviations and unresolved inconsistencies. Do not claim conformance without evidence.
 
 ## Execution
 
 - Before material changes, state the intended scope and deliverables.
-- Maintain PROGRESS.md and the relevant experiment record as work progresses.
+- Maintain PROGRESS.md and relevant experiment records as work progresses.
 - Update CHANGELOG.md for framework changes; distinguish proposals from adopted changes.
 - Use small, descriptive commits; do not force-push or overwrite others' work.
 - Keep secrets, participant identifiers and confidential data out of this public repository.
-- Stop and ask when scope, authorization, evidence or acceptance criteria are ambiguous.
+- Stop and ask when scope, authorization, behavior or acceptance criteria are ambiguous.
 
-## Quality gates
+## Readiness and review
 
-A gate should identify inputs, outputs, evidence, outstanding risks and the permissible next decisions (advance, revisit, pivot or stop). An agent may recommend a decision, but it does not authorize itself to advance.
+The readiness to implement should be based on agreed functional scope, sufficient modeling, traceability and verification criteria appropriate to the change. The precise gate is experimental and requires human agreement. Technical conformance is checked throughout development; it is not a substitute for functional clarification.
 
 These instructions are an initial working agreement, subject to explicit human review and refinement.

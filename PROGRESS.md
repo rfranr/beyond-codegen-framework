@@ -1,6 +1,37 @@
 # Progress log
 
-## 2026-12-30 — Framework initialization
+## 2026-12-30 — Scope correction and top-down baseline
+
+**Status:** v0.2 provisional; development framework scope agreed, detailed methodology not yet validated.
+
+### Recorded decisions
+- Restrict the framework to top-down software development, starting with functional definition.
+- Exclude problem/market discovery, business hypothesis validation and real-world product validation as framework phases.
+- Map the functional definition to a DSL or equivalent structured representation with clear bidirectional traceability.
+- Develop domain models before, during or after the initial structured specification as needed; do not prescribe a rigid order.
+- Derive test specifications and optional formal specifications from the structured specification.
+- Implement once the problem is sufficiently modeled.
+- Repeat the process for functional additions, modifications and removals, maintaining consistency across affected artifacts.
+- Treat technical verification as a cross-cutting responsibility and framework retrospective as methodology maintenance, not development phases.
+
+### Proposed, not yet validated
+- Activity names and boundaries in README.md.
+- Artifact identifiers, mapping representation, readiness criteria, agent roles and process metrics.
+- Independent conformance checks and specific change-impact procedures.
+
+### Experiment status and next proposed milestone
+Social Microcommunities remains Experiment 001. Its event/community concept is context, not an approved functional specification. Its business discovery is a separate responsibility. The next in-scope activity is to document and agree on the functional definition for the chosen software scope, then experiment with its structured representation and domain models.
+
+### Open questions
+- How should natural-language functional requirements and structured specifications be linked and versioned?
+- How should domain models and structured specifications remain consistent?
+- Which test artifacts can be derived reliably, and when are formal specifications worthwhile?
+- What constitutes sufficient modeling for implementation?
+- How can a functional change propagate through artifacts without traceability loss?
+
+---
+
+## 2026-12-30 — Framework initialization (historical; scope superseded above)
 
 **Status:** v0.1 baseline; exploratory, not validated.
 
@@ -29,3 +60,5 @@ Define the problem space and the evidence required to determine whether it merit
 - What measurable conditions would justify advancing, pivoting or stopping?
 - Which activities are suitable for agent automation, and which require human participation or approval?
 - How will the framework itself be evaluated against alternative ways of working?
+
+**Historical note:** The eight-phase lifecycle, business discovery activities and product validation recommendations above were an overly broad initial proposal. They are superseded by the v0.2 scope correction; they are retained solely as a record of the experiment's evolution.

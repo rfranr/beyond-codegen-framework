@@ -1,36 +1,33 @@
 # Experiment 001 — Social Microcommunities
 
-- **Status:** Discovery; product hypothesis not validated.
-- **Framework:** v0.1 provisional.
+- **Status:** Awaiting functional definition.
+- **Framework:** v0.2 provisional.
 - **Start record:** 2026-12-30.
 
-## Initial intuition
+## Context
 
-Aggregate real-world events and explore whether people would benefit from forming small communities around those events. This is a starting idea, not a confirmed requirement or product specification.
+The initial project concept is to aggregate real-world events and enable small communities around them. This is context only, not an approved functional specification. Business discovery, competitor research and commercial viability belong to a separate responsibility outside this framework.
 
-The owner previously explored existing event and community platforms and expressed concern about the amount of competition. No underlying research artifacts have yet been recorded here. A music-preview feature for concert discovery was also raised as an alternative worth investigating, without selecting it as the solution.
+## Engineering experiment objectives
 
-## Objectives
+1. Produce an explicit, human-reviewed functional definition for the selected feature scope.
+2. Represent it in a DSL or equivalent structured specification with clear bidirectional traceability.
+3. Develop domain models in coordination with that specification.
+4. Derive tests and optional formal specifications when necessary.
+5. Implement once modeling is sufficient and record independent conformance evidence.
+6. Repeat the process for functional additions, modifications and removals, tracking the effects on all affected artifacts.
+7. Document lessons that could improve the reusable framework.
 
-1. Investigate whether a meaningful unmet problem exists.
-2. Identify existing alternatives and their limitations using sourced evidence.
-3. Define falsifiable hypotheses and agree on practical validation experiments.
-4. Decide whether to proceed, pivot or stop before committing to implementation.
-5. Learn which parts of the process are effective, repeatable and suitable for AI assistance.
+## Current status
 
-## Evidence status
+No approved functional specification, structured specification, domain model, implementation or conformance evidence has been recorded here. No DSL, model format, architecture, technology stack or formal verification technique has been selected.
 
-No validated customer interviews, behavioral measurements, market estimates, competitive comparisons or acceptance thresholds have been recorded in this repository. Do not infer demand from agent opinions or from the existence of competitors.
+## Next proposed activity
 
-## First proposed activity
-
-Problem discovery: identify candidate user groups, situations, current alternatives and observable friction. Agree on evidence and criteria before judging whether a problem is worth addressing.
+Document the functional definition for the chosen software scope. Identify ambiguities and unresolved functional decisions before selecting a structured representation. Establish how the functional definition and that representation will be linked; develop the domain models as the specification evolves.
 
 ## Framework feedback
 
-Record what worked, what failed, assumptions made by agents, human interventions, time spent and candidate methodology changes. The framework may succeed even if the product experiment is stopped.
+Record what worked, what failed, assumptions made by agents, human interventions, time spent, traceability gaps, change-impact findings and candidate methodology improvements.
 
-## Decisions
-
-- This is the first experiment of the framework.
-- No product, technology stack, target segment or implementation plan has been approved.
+The initial v0.1 business-discovery framing has been superseded by the v0.2 scope decision. Its historical record is retained in the repository progress log and Git history.

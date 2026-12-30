@@ -1,41 +1,58 @@
 # Beyond Codegen Framework
 
-**Beyond generating code. Engineering the entire process.**
+**Beyond generating code. Model the problem before implementing it.**
 
-An experimental, evidence-driven framework for AI-assisted software engineering, from problem discovery to verified implementation.
+An experimental framework for top-down, specification-driven, AI-assisted software development with end-to-end traceability and verifiable implementation.
 
-## Purpose
+## Scope
 
-This project investigates how humans and AI agents can jointly discover worthwhile problems, validate hypotheses, specify solutions, implement them and verify their outcomes. Generating code is only one part of that lifecycle.
+The framework begins with the **functional definition** of the software to be developed. It investigates how to transform that definition into explicit, traceable models and specifications, derive verification artifacts, implement the modeled behavior and evolve the software consistently.
 
-The framework itself is an experiment: it must evolve from documented evidence and real use, not from assumptions or a desire to automate everything.
+**In scope:** functional definition, structured specifications, domain modeling, derivation of tests and optional formal specifications, implementation, technical conformance and iterative functional changes.
+
+**Out of scope:** market research, business opportunity discovery, competitor analysis, commercial viability, validation of market demand and other business or product discovery activities. These are separate responsibilities and may provide inputs to the framework.
 
 ## Status
 
-**v0.1 — provisional baseline.** The repository records proposed practices and experiments, not a proven methodology. A decision to stop a product experiment may be a successful outcome of the framework.
+**v0.2 — provisional working baseline.** The top-down scope and conceptual flow have been agreed. Specific phase boundaries, artifact formats, tools, modeling languages and acceptance criteria remain subject to experimentation and human approval.
 
-## Proposed lifecycle
+## Proposed development flow
 
-| Phase | Purpose |
+| Activity | Purpose |
 | --- | --- |
-| 01. Problem discovery | Identify and characterize a problem without presupposing a solution. |
-| 02. Market discovery | Investigate existing alternatives, unmet needs and relevant evidence. |
-| 03. Hypothesis validation | Define falsifiable hypotheses and test them against observable evidence. |
-| 04. Solution design | Compare candidate solutions against validated needs and constraints. |
-| 05. Formal specification | Make requirements, domain behavior and relevant invariants verifiable. |
-| 06. Implementation | Implement approved specifications with human oversight and agent assistance. |
-| 07. Verification and validation | Verify conformance and validate usefulness with real evidence. |
-| 08. Framework retrospective | Evaluate and refine the methodology itself. |
+| 1. Functional definition | Describe required behavior, business rules, use cases and constraints in natural language. |
+| 2. Problem modeling | Represent the functional definition in a DSL or equivalent structured specification, with explicit traceability; develop domain models alongside it. |
+| 3. Verification artifacts | Derive test specifications from the structured specification and, where necessary, formal specifications or properties. |
+| 4. Implementation and conformance | Implement once the problem is sufficiently modeled; check independently that the implementation conforms to the modeled behavior. |
+| 5. Evolution | Add, modify or remove functionality by returning to the functional definition and propagating changes through affected artifacts. |
 
-The lifecycle is iterative. A phase may be revisited, skipped with justification, or terminate an experiment. These phases and gates are proposals, not validated requirements.
+Domain modeling and structured specification are mutually informing activities, not a strictly ordered sequence. Verification is a cross-cutting responsibility rather than a final standalone phase. Formal specification is optional and justified by the problem. The framework is iterative, not a one-pass waterfall process.
+
+## Traceability
+
+The central relationship is between the functional definition and its structured representation. The other artifacts should preserve an explicit, navigable chain back to that definition, in both directions.
+
+```text
+Functional definition / requirements
+         ↕
+Structured specification (DSL or equivalent) ↔ Domain models
+         ↕
+Test specifications / optional formal specifications
+         ↕
+Implementation and conformance evidence
+```
+
+These relationships may be many-to-many; the diagram is conceptual, not a mandated schema. The identifier strategy, mapping format and consistency checks remain open for experimentation.
+
+When functionality changes, identify impacted requirements, specifications, models, verification artifacts and implementation. Update or retire affected artifacts and recheck conformance. Do not silently introduce behavior through code that is absent from the functional definition.
 
 ## Repository organization
 
 - [methodology/](methodology/): principles and methodology evolution.
-- [phases/](phases/): reusable phase contracts and acceptance criteria.
-- [templates/](templates/): reusable working artifacts.
-- [agents/](agents/): agent roles and operating constraints.
-- [metrics/](metrics/): measurable outcomes and process efficiency.
+- [phases/](phases/): reusable development activity contracts.
+- [templates/](templates/): reusable, traceable working artifacts.
+- [agents/](agents/): agent responsibilities and operating constraints.
+- [metrics/](metrics/): framework effectiveness and process quality.
 - [experiments/](experiments/): concrete applications and evidence.
 - [AGENTS.md](AGENTS.md): repository-wide agent instructions.
 - [PROGRESS.md](PROGRESS.md): progress and decision log.
@@ -43,17 +60,8 @@ The lifecycle is iterative. A phase may be revisited, skipped with justification
 
 ## First experiment
 
-[Experiment 001 — Social Microcommunities](experiments/001-social-microcommunities/): investigate whether communities organized around real-world events address an unmet need. The product concept is not yet validated.
+[Experiment 001 — Social Microcommunities](experiments/001-social-microcommunities/) is the first proposed application of the framework. Its business viability is outside this repository's scope. Development work begins from its functional definition.
 
 ## Related project
 
-[beyond-codegen](https://github.com/rfranr/beyond-codegen) investigates specification-driven implementation and independent conformance verification. This framework extends the investigation upstream to problem and solution discovery and downstream to real-world validation.
-
-## Working principles
-
-- Evidence before conclusions; requirements before implementation.
-- Distinguish observation, hypothesis, inference and decision.
-- Record human approvals and agent contributions.
-- Prefer reproducible experiments and independent validation.
-- Do not confuse AI-generated opinions with customer evidence.
-- Document rejected hypotheses, uncertainty and failed experiments.
+[beyond-codegen](https://github.com/rfranr/beyond-codegen) investigates specification-driven implementations and independent conformance verification. This framework extends that investigation to the earlier functional definition and modeling activities and the evolution of functionality over time.

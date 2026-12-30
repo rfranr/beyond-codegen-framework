@@ -1,14 +1,17 @@
 # Templates
 
-Reusable, technology-neutral artifacts belong here. Create or refine concrete templates when an experiment demonstrates a need.
+Reusable, technology-neutral development artifacts belong here. Create or refine concrete templates when an experiment demonstrates a need.
 
 ## Candidate templates
 
-- Problem statement: target population, context, observed friction, alternatives, assumptions and unknowns.
-- Hypothesis: falsifiable statement, evidence required, experiment design, decision threshold and limitations.
-- Research evidence: source, date, observation, collection method, relevance and uncertainty.
-- Decision record: options, evidence, trade-offs, decision maker, approval, date and consequences.
-- Phase contract: inputs, activities, outputs, evidence, exit criteria and transitions.
-- Retrospective: expected vs. observed results, cost, failures and proposed improvements.
+- Functional requirement: identifier, natural-language behavior, relevant rules, scenarios, constraints and unresolved questions.
+- Structured specification record: identifier, DSL or equivalent representation, source functional requirement links and version.
+- Domain model record: entities, relationships, state, operations, invariants and related specification elements.
+- Verification specification: source specification links, test scenario or property, expected result and evidence; optional formal representation if justified.
+- Traceability record: source and target artifact identifiers, relationship, version and unresolved inconsistencies.
+- Functional change record: addition, modification or removal; rationale, affected requirements, impacted artifacts, verification plan and approval.
+- Decision record: options, trade-offs, decision maker, approval, date and consequences.
+- Activity contract: inputs, activities, outputs, traceability and readiness criteria.
+- Framework retrospective: observed results, cost, failures and proposed improvements; maintenance only.
 
-These are proposed artifact types, not mandatory documentation for every task. Avoid templates that create overhead without improving decisions or reproducibility.
+These are proposed artifact types, not mandatory files or schemas. Avoid documentation that does not improve understanding, traceability, verification or reproducibility.

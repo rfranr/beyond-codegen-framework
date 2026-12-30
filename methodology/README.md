@@ -1,21 +1,27 @@
 # Methodology
 
-This directory defines the reusable methodology, independent of any specific product or technology.
+This directory defines the reusable top-down software development methodology, independent of a particular product, language or tool.
 
-## Initial working principles
+## Working principles
 
-- Start from a problem, not an implementation.
-- Make assumptions and hypotheses explicit.
-- Seek evidence that could disconfirm a hypothesis.
-- Separate technical correctness from real-world usefulness.
-- Prefer traceable, reproducible decisions and independent verification.
-- Treat human and AI roles as explicit responsibilities.
-- Iterate based on results, including the decision to stop.
+- Functional definition comes before implementation.
+- Represent required behavior in a structured specification (DSL or equivalent) that is explicitly traceable to natural-language functional requirements.
+- Develop domain models and structured specifications in an iterative, mutually informing manner.
+- Derive verification artifacts from the structured specification; use formal specifications when justified, not as a mandatory step.
+- Reach an agreed degree of problem modeling before implementation.
+- Keep technical verification and conformance evidence independent of implementation claims where possible.
+- Evolve functionality by changing the functional definition and consistently updating all affected artifacts.
+- Maintain bidirectional traceability across artifacts and preserve change history.
+- Keep the framework independent of specific languages, models, tools and architectural patterns.
 
-## Evolution
+## Scope boundary
 
-A proposed methodology change should identify its motivation, affected phases, supporting experiment evidence, expected benefit and risks. Record approval and update the changelog when adopted. Do not silently turn a practice observed in one experiment into a universal rule.
+Business and product discovery are external to this methodology. Business rules and functional requirements are inputs to development; assessing whether a market opportunity exists is not part of this framework.
 
-## Research backlog
+## Framework evolution
 
-Relevant existing practices to investigate and compare include Customer Development, Lean Startup, product discovery, experimental design, requirements engineering and formal verification. Their suitability has not yet been assessed; no specific methodology is mandated.
+The framework itself is experimental. A proposed methodology change should identify its motivation, affected activities, experiment evidence, expected benefit and risks. Record approval and update the changelog when adopted. Retrospectives are a maintenance practice, not a development phase.
+
+## Open research topics
+
+Functional analysis, domain modeling, DSL design, specification traceability, test derivation, formal methods, conformance verification and incremental change-impact analysis. Investigate candidate methods without mandating them in advance.

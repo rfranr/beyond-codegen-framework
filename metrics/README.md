@@ -1,16 +1,18 @@
 # Metrics
 
-Evaluate the framework as well as the product. Candidate measures below have not yet been validated; define collection methods, baselines and thresholds with the human maintainer before use.
+Evaluate the top-down development process and its ability to maintain functional conformance during evolution. Candidate measures below have not yet been validated; agree on definitions, baselines and thresholds with the human maintainer before use.
 
 | Measure | Candidate definition |
 | --- | --- |
-| Elapsed time | Calendar time from task start to recorded decision. |
-| Human effort | Human time spent researching, reviewing, correcting and deciding. |
-| Agent effort | Tool usage, token or monetary cost when observable. |
-| Evidence coverage | Supported material claims divided by material claims assessed; report sample size and evidence criteria. |
+| Functional-to-specification coverage | Share of in-scope functional requirements linked to structured specification elements. |
+| Reverse traceability | Share of sampled specification elements justified by functional requirements; record exceptions. |
+| Verification coverage | Share of applicable specification elements linked to relevant tests or justified formal verification artifacts. |
+| Conformance | Report checks passed, failed, inconclusive or not executed, and the behavior they cover. |
+| Change-impact completeness | Share of identified affected artifacts updated or explicitly justified after a functional change; independently review missing impacts. |
+| Consistency defects | Observed contradictions, orphaned artifacts, stale links and unmodeled implementation behavior. |
 | Rework | Time or artifacts revised after review; record reason. |
-| Hypothesis outcomes | Counts of supported, rejected and inconclusive hypotheses. |
-| Traceability | Share of sampled decisions linked to evidence and approval. |
-| Verification | Passed checks divided by applicable checks; report what was tested and what remains untested. |
+| Human effort | Human time spent defining, reviewing, correcting and deciding. |
+| Agent effort | Tool usage, token or monetary cost when observable. |
+| Elapsed time | Calendar time from task start to recorded outcome. |
 
-Avoid treating proxy metrics or volume of generated artifacts as success. Measure downstream usefulness and error rates where possible. Record missing observations as unknown, not zero. Product-specific metrics belong in the relevant experiment.
+Report sample sizes, measurement definitions and limitations. High link coverage does not prove semantic correctness; passing tests does not establish requirements completeness. Unknown observations must not be recorded as zero. Business viability and market metrics are outside scope.
