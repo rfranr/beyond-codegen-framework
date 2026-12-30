@@ -26,7 +26,7 @@ The framework begins with the **functional definition** of the software to be de
 | 4. Implementation and conformance | Implement once the problem is sufficiently modeled; check independently that the implementation conforms to the modeled behavior. |
 | 5. Evolution | Add, modify or remove functionality by returning to the functional definition and propagating changes through affected artifacts. |
 
-Domain modeling and structured specification are mutually informing activities, not a strictly ordered sequence. Verification is a cross-cutting responsibility rather than a final standalone phase. Formal specification is optional and justified by the problem. The framework is iterative, not a one-pass waterfall process. The listed activities are not project-wide sequential phases: they may overlap, repeat and feed back into one another. Implementation readiness concerns the functional scope being implemented; unrelated open questions need not prevent progress. The exact criteria for sufficient modeling and readiness remain subject to human agreement.
+Domain modeling and structured specification are mutually informing activities, not a strictly ordered sequence. Verification is a cross-cutting responsibility rather than a final standalone phase. Start with the simplest functional DSL or equivalent structured specification that captures the behavior. Derive tests from it and introduce formal models (such as Quint) only when the behavior justifies them; do not make formal modeling the default first step. The framework is iterative, not a one-pass waterfall process. The listed activities are not project-wide sequential phases: they may overlap, repeat and feed back into one another. Implementation readiness concerns the functional scope being implemented; unrelated open questions need not prevent progress. The exact criteria for sufficient modeling and readiness remain subject to human agreement.
 
 ### Conceptual flow
 
@@ -64,6 +64,16 @@ Implementation and conformance evidence
 These relationships may be many-to-many; the diagram is conceptual, not a mandated schema. The identifier strategy, mapping format and consistency checks remain open for experimentation.
 
 When functionality changes, identify impacted requirements, specifications, models, verification artifacts and implementation. Update or retire affected artifacts and recheck conformance. Do not silently introduce behavior through code that is absent from the functional definition.
+
+### First traceability candidate — StrictDoc (provisional)
+
+StrictDoc is the first tooling candidate for explicit bidirectional links between natural-language requirements and structured specifications. It is not a mandatory framework dependency, a chosen DSL, or a semantic consistency checker.
+
+The [minimal StrictDoc 0.33.1 experiment](https://github.com/rfranr/beyond-codegen-framework/blob/a223d425b954d7372ad39427d4a3d3b26e2e60a3/experiments/strictdoc.md) reported direct Markdown ↔ Quint range links without a custom adapter; navigation was inspected in exported HTML, not tested in an editor. Requirement changes appeared in the changelog, but model changes did not produce an impact warning. [OpenFastTrace](https://github.com/rfranr/micro-social/blob/fae3467aecfc5e315729cd2cff74c78c240b214f/experiments/openfasttrace/RESULTS.md) is not the first candidate: its tested CLI ignored Quint and did not detect same-revision content changes.
+
+Keep traceability independent of the DSL and IDE. Treat content-change detection and impact review as separate responsibilities: Git-based comparison against a reviewed baseline is a possible minimal complement, not yet validated. Changes to either endpoint must trigger review of affected relationships; valid links alone do not prove semantic agreement.
+
+The next practical step is to model one functional slice with a lightweight structured specification and try the traceability workflow. Formal modeling is optional and deferred until justified. Avoid new infrastructure or integrations until a concrete need is demonstrated.
 
 ## Repository organization
 
