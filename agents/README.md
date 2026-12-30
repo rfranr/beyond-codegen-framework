@@ -27,6 +27,14 @@ Use the agreed local framework revision; specify it explicitly if the checkout i
 
 Details when needed: [behavioral coverage](../methodology/README.md#behavioral-coverage-and-contract-boundaries), [implementation status](../README.md#requirement-implementation-status), [activity guidance](../phases/).
 
+## Documentation discipline
+
+- Keep one authoritative source for each functional fact. Update existing requirements, decisions and domain contracts instead of duplicating them in narrative documentation. Use traceable cross-references; structured specifications and executable tests remain necessary when they add modeling or verification value.
+- Preserve human-approved semantics, decisions, open questions, scope limitations and traceability. Record concise, verifiable acceptance evidence in existing artifacts; keep implementation history in Git rather than repeating it in reports.
+- Before creating any additional narrative document (including reviews, plans, progress or implementation reports), identify its unique, durable information and why no existing artifact can hold it. Obtain explicit human approval before creating it. A request to implement a requirement alone is not that approval.
+- This guard does not require separate approval for normal updates to existing authoritative artifacts or necessary structured specifications, models, code and tests within the agreed slice. Do not silently remove authoritative information or weaken acceptance checks to reduce documentation.
+- Before delivery, review added or expanded documentation for redundancy. Remove only unnecessary material introduced in the current iteration; propose a separate cleanup for pre-existing documentation rather than expanding the functional scope.
+
 ## Context efficiency
 
 Treat context efficiency as an operational quality concern, without weakening verification or hiding failures.

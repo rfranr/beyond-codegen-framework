@@ -1,5 +1,12 @@
 # Progress log
 
+## 2026-12-30 — Documentation discipline
+
+- Human approved a documentation guard after the micro-social documentation refactor exposed redundant implementation narratives. Consolidate durable information in existing authoritative artifacts; require justification and approval for new narrative documents while retaining structured specifications, tests and traceable evidence.
+- Apply the guard to the next functional slice before considering a broader documentation cleanup. No automatic enforcement or new dependencies; effectiveness remains to be evaluated.
+
+---
+
 ## 2026-12-30 — Consolidate agent invocation
 
 - Remove `templates/functional-iteration.md`, superseding the earlier prompt template. Keep the minimal invocation in `agents/README.md`, with templates reserved for reusable development artifacts. No workflow or verification changes.

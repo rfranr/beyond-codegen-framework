@@ -4,6 +4,8 @@ Framework changes are recorded here. Experiment-specific updates belong in the c
 
 ## v0.3 — 2026-12-30
 
+- Adopt an operational documentation guard: preserve authoritative knowledge and executable evidence, avoid redundant narrative, and require human approval before adding standalone narrative documents. No tooling or verification changes; evaluate during the next functional iteration.
+
 - Remove the redundant functional iteration prompt template; keep the minimal invocation and operational guidance together in `agents/README.md`. No methodology change.
 
 - Operational documentation: make `agents/README.md` the compact entry point, simplify the functional iteration prompt, and introduce provisional context-efficiency guidance (scoped reads, fresh sessions per slice, concise verification output). Existing verification and human approval rules remain unchanged; no methodology version increment or new tooling.
