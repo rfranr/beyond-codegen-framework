@@ -1,7 +1,7 @@
 # Experiment 001 — Social Microcommunities
 
-- **Status:** Functional analysis baseline recorded; problem modeling in progress.
-- **Framework:** v0.2 provisional.
+- **Status:** Eight of 19 requirements have bounded implementation evidence; contract-boundary review pending.
+- **Framework:** v0.2 used for the recorded implementation iterations; v0.3 adopted for subsequent work.
 - **Start record:** 2026-12-30.
 - **Experiment repository:** [rfranr/micro-social](https://github.com/rfranr/micro-social).
 
@@ -29,9 +29,15 @@ The functional definition and domain modeling activities are underway. A [minima
 
 Gherkin and YAML + CEL are complementary provisional candidates, alongside StrictDoc for traceability. No mandatory DSL, runtime, architecture or formal technique has been selected. The baseline does not imply implementation readiness.
 
+## Iteration evidence and v0.3 finding
+
+At [micro-social main 95a982d](https://github.com/rfranr/micro-social/tree/95a982dbfdbc3f1ce1eefc78bd414627dc4454b0), eight requirements have scoped implementation records (RF-001, RF-002, RF-003, RF-004, RF-010, RF-011, RF-012 and RF-014). The latest iteration reported 38 domain tests, 21 specification tests, typecheck, 10 LSP regressions and StrictDoc export passing; execution was not independently repeated. The earlier feasibility records above are historical.
+
+Review of [RF-010 scheduling code](https://github.com/rfranr/micro-social/blob/95a982dbfdbc3f1ce1eefc78bd414627dc4454b0/domain/events.ts) and its approved contract shows that valid future times are caller preconditions, not runtime rejection checks. Negative CEL fixtures and conformance under admissible inputs do not establish rejection of invalid input. Earlier scope decisions remain historical; the human approved the [v0.3 coverage rule](../../methodology/README.md#behavioral-coverage-and-contract-boundaries) in response. Next apply a scoped audit of existing contracts, review responsibility for preconditions and derive missing applicable acceptance cases. Do not silently introduce new error semantics or claim the audit is complete.
+
 ## Next proposed activities
 
-Continue with one real functional slice, starting from the authoritative functional definition and domain models. Use Gherkin for scenarios and CEL for general rules only where they add value; use StrictDoc provisionally for traceability. Derive acceptance tests and consider Quint only if formal verification is justified. Identify open functional questions that affect the selected behavior before implementing it; unrelated questions may remain open. No project-wide gate or new infrastructure is required.
+Review existing bounded contracts and acceptance evidence under v0.3 before extending functional scope. Then continue with real functional slices, starting from the authoritative functional definition and domain models. Use Gherkin for scenarios and CEL for general rules only where they add value; use StrictDoc provisionally for traceability. Derive acceptance tests and consider Quint only if formal verification is justified. Identify open functional questions that affect the selected behavior before implementing it; unrelated questions may remain open. No project-wide gate or new infrastructure is required.
 
 ## Remaining verification
 

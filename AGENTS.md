@@ -18,6 +18,8 @@ These rules apply throughout the repository. The framework is experimental. The 
 - Make the relationship between functional requirements and their DSL or equivalent structured representation explicit and bidirectional.
 - Develop domain models and structured specifications together when useful; do not enforce an artificial order between them.
 - Derive test specifications from the structured representation. Introduce formal specifications when justified and approved, not by default.
+- Apply the [behavioral coverage rule](methodology/README.md#behavioral-coverage-and-contract-boundaries): consider valid, invalid and boundary cases, preconditions and their responsible guarantor, postconditions, invariants and state preservation on rejection. Ask for human approval of material ambiguities or justified scope exclusions; do not silently make invalid-input behavior a caller obligation.
+- Derive and execute checks for agreed negative behavior against the actual implementation; negative predicate fixtures alone do not prove implementation rejection. Record unverified preconditions and scope limits, and reassess Implementation status when acceptance evidence is incomplete.
 - Identify the source, dependencies and version of each relevant artifact; distinguish proposed behavior from accepted behavior.
 - Do not treat generated tests as proof of correctness. Record what was actually checked, how it was checked and what remains unverified.
 - Keep verification independent of implementation claims where practicable.

@@ -2,6 +2,13 @@
 
 Framework changes are recorded here. Experiment-specific updates belong in the corresponding experiment records and PROGRESS.md.
 
+## v0.3 — 2026-12-30
+
+- Adopt scope-specific behavioral coverage: valid and invalid paths, boundary cases, preconditions with explicit responsibility, postconditions, invariants and state preservation on rejection.
+- Require material negative-path ambiguities or exclusions to be resolved or explicitly agreed before claiming conformance. Distinguish invalid predicate fixtures from verification of actual implementation rejection.
+- Reassess existing contracts and requirement Implementation status against applicable acceptance evidence. The method remains iterative and tool-independent; no new tool, mandatory DSL, formal method or project-wide gate is introduced.
+- Motivation: Experiment 001 exposed valid-input conformance that does not establish invalid-input handling. Existing experiment code is not changed by this release.
+
 ## v0.2 — 2026-12-30
 
 Documentation clarification (2026-12-30): explicitly distinguish iterative, overlapping activities from sequential project-wide gates. Readiness concerns the behavior being implemented, without requiring unrelated open questions to be closed. Formal specification remains optional; detailed readiness criteria are still provisional.

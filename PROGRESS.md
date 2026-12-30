@@ -1,5 +1,13 @@
 # Progress log
 
+## 2026-12-30 — v0.3 behavioral coverage and contract boundaries
+
+- Human approved tightening the framework after reviewing micro-social: `scheduleEvent` assumes admissible future instants rather than rejecting invalid ones. Earlier bounded contracts explicitly excluded invalid-input outcomes; the finding is a methodology coverage gap, not an unauthorized implementation deviation.
+- Adopt the behavioral coverage rule in methodology, activity guidance, agent instructions and templates. Expected benefit: make negative and boundary behavior and responsibility for preconditions visible before implementation; avoid confusing invalid predicate fixtures with implementation rejection. Risk: unnecessary validation or scope expansion, mitigated by agreed exclusions and caller-owned contracts.
+- Next experiment action (not performed here): audit existing contracts and acceptance evidence, prioritize material gaps with human approval, and reassess Implementation status. No tooling or micro-social code changes.
+
+---
+
 ## 2026-12-30 — Requirement implementation status
 
 - Record the minimal per-requirement Implementation convention (Pending, Partial, Implemented), separate from functional approval. Complete implementation requires traceable acceptance evidence; partial scope or incomplete verification remains Partial. Keep the field in the authoritative requirement, without a new register or tooling.

@@ -14,7 +14,7 @@ The framework begins with the **functional definition** of the software to be de
 
 ## Status
 
-**v0.2 — provisional working baseline.** The top-down scope and conceptual flow have been agreed. Specific activity boundaries, artifact formats, tools, modeling languages and acceptance criteria remain subject to experimentation and human approval.
+**v0.3 — provisional working baseline.** The top-down scope and conceptual flow have been agreed. Specific activity boundaries, artifact formats, tools, modeling languages and acceptance criteria remain subject to experimentation and human approval.
 
 ## Proposed development flow
 
@@ -47,6 +47,12 @@ flowchart TD
 
 Arrows express relationships, derivation and feedback, not mandatory completion order. Dashed arrows denote optional formal specification. Implementation is scoped to sufficiently modeled behavior with agreed acceptance criteria; verification and feedback occur throughout development. Functional additions, modifications and removals re-enter at the functional definition.
 
+### Behavioral coverage and contract boundaries
+
+Before implementing a scoped operation, identify applicable valid paths, invalid paths, boundary cases, preconditions, postconditions, invariants and state preservation on rejection. Specify the expected outcomes or explicitly justify exclusions. A caller-owned precondition must identify who guarantees it and how that guarantee is established; an unverified caller obligation is a scope limitation, not evidence that invalid input is rejected. Resolve material ambiguities with the human maintainer.
+
+Derive executable checks from the agreed specification, including negative and boundary behavior where applicable. Distinguish testing a specification predicate on invalid data from testing the implementation's response to invalid input. See the [methodology](methodology/README.md#behavioral-coverage-and-contract-boundaries) for the reusable coverage rule. This applies to the selected scope, not as a project-wide gate or a mandatory new tool.
+
 ### Requirement implementation status
 
 Record `Implementation` alongside the existing functional approval status in the authoritative requirement, without a separate progress register. For Markdown, use one field such as `**Implementation**: Pending`.
@@ -57,7 +63,7 @@ Record `Implementation` alongside the existing functional approval status in the
 | Partial | Some behavior is implemented, or full acceptance has not yet been verified. |
 | Implemented | All accepted behavior is implemented and the applicable acceptance checks have passed, with traceable evidence. |
 
-Functional approval (`Accepted`, `Derived`, `Proposed`, or equivalent) is independent of implementation progress. Modeling, linked specifications and passing syntax checks do not establish implementation. Update the implementation field after verification; reassess it when the requirement, implementation or acceptance criteria change. An agent must not change functional approval or declare complete implementation without supporting evidence. This convention tracks progress per requirement, not a project-wide phase gate.
+Functional approval (`Accepted`, `Derived`, `Proposed`, or equivalent) is independent of implementation progress. Modeling, linked specifications and passing syntax checks do not establish implementation. Update the implementation field after verification; reassess it when the requirement, implementation or acceptance criteria change. If accepted behavior or its applicable verification is incomplete, use Partial; do not infer invalid-input handling from conformance under preconditions. An agent must not change functional approval or declare complete implementation without supporting evidence. This convention tracks progress per requirement, not a project-wide phase gate.
 
 ## Traceability
 
@@ -114,7 +120,7 @@ Proceed with real functional slices using these candidates where useful. The [re
 
 ## First experiment
 
-[Experiment 001 — Social Microcommunities](experiments/001-social-microcommunities/) is the first proposed application of the framework. Its business viability is outside this repository's scope. Development work begins from its functional definition. The experiment repository [micro-social](https://github.com/rfranr/micro-social) already records a functional analysis baseline and conceptual domain models; a bounded structured specification feasibility experiment has been reviewed; integration with the original functional documents and derived tests remain pending.
+[Experiment 001 — Social Microcommunities](experiments/001-social-microcommunities/) is the first proposed application of the framework. Its business viability is outside this repository's scope. Development work begins from its functional definition. The experiment repository [micro-social](https://github.com/rfranr/micro-social) records the functional baseline and iterative bounded domain implementations with traceable specifications and acceptance evidence. The experiment record describes the v0.3 contract-boundary finding and pending audit.
 
 ## Related project
 

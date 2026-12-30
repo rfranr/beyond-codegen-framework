@@ -6,8 +6,8 @@ Reusable, technology-neutral development artifacts belong here. Create or refine
 
 - Functional requirement: identifier, natural-language behavior, relevant rules, scenarios, constraints and unresolved questions.
 - Structured specification record: identifier, DSL or equivalent representation, source functional requirement links and version.
-- Domain model record: entities, relationships, state, operations, invariants and related specification elements.
-- Verification specification: source specification links, test scenario or property, expected result and evidence; optional formal representation if justified.
+- Domain model record: entities, relationships, state, operations, preconditions and responsible guarantor, postconditions, invariants, frame conditions and related specification elements.
+- Verification specification: source specification links, test scenario or property (valid, invalid and boundary cases where applicable), expected result including state preservation on rejection, scope exclusions and evidence; optional formal representation if justified.
 - Traceability record: source and target artifact identifiers, relationship, version and unresolved inconsistencies.
 - Functional change record: addition, modification or removal; rationale, affected requirements, impacted artifacts, verification plan and approval.
 - Decision record: options, trade-offs, decision maker, approval, date and consequences.

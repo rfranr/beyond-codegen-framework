@@ -21,6 +21,14 @@ This directory will contain reusable activity contracts. The top-down scope is a
 
 Technical verification is cross-cutting. Formal methods are optional. Business discovery and product viability validation are outside this development process; framework retrospectives are a separate maintenance activity.
 
+## Behavioral coverage
+
+- Activities 01–02 identify applicable valid, invalid and boundary behavior, preconditions and responsibility for their enforcement, postconditions, invariants and state preservation on rejection. Resolve material ambiguities or agree explicit scope exclusions.
+- Activity 03 derives checks for agreed behavior, including negative and boundary cases; distinguish predicate verification from actual implementation rejection.
+- Activities 04–05 verify actual results and reassess affected acceptance evidence and Implementation status. Caller obligations not demonstrably guaranteed remain limitations.
+
+See the [behavioral coverage rule](../methodology/README.md#behavioral-coverage-and-contract-boundaries). These are scope-specific, iterative responsibilities, not additional sequential phases.
+
 ## Activity contract
 
 Future contracts should specify purpose, prerequisites, inputs, outputs, traceability obligations, human/agent responsibilities, verification and readiness criteria, and allowable iteration. The exact contract format is not yet fixed.
