@@ -110,7 +110,7 @@ Proceed with real functional slices using these candidates where useful. The [re
 
 - [methodology/](methodology/): principles and methodology evolution.
 - [phases/](phases/): reusable development activity contracts.
-- [templates/](templates/): reusable, traceable working artifacts.
+- [templates/](templates/): reusable, traceable working artifacts, including the [functional iteration prompt](templates/functional-iteration.md).
 - [agents/](agents/): agent responsibilities and operating constraints.
 - [metrics/](metrics/): framework effectiveness and process quality.
 - [experiments/](experiments/): concrete applications and evidence.

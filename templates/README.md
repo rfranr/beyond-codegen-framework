@@ -2,6 +2,10 @@
 
 Reusable, technology-neutral development artifacts belong here. Create or refine concrete templates when an experiment demonstrates a need.
 
+## Reusable prompts
+
+- [Functional iteration prompt](functional-iteration.md): scope an agent task using the established framework workflow, project conventions and evidence-based delivery. Derived from the repeated micro-social iterations; not a mandatory artifact.
+
 ## Candidate templates
 
 - Functional requirement: identifier, natural-language behavior, relevant rules, scenarios, constraints and unresolved questions.

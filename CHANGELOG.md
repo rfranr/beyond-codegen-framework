@@ -4,6 +4,8 @@ Framework changes are recorded here. Experiment-specific updates belong in the c
 
 ## v0.3 — 2026-12-30
 
+- Documentation addition: reusable functional iteration prompt derived from micro-social. No new methodology rule or version increment.
+
 - Adopt scope-specific behavioral coverage: valid and invalid paths, boundary cases, preconditions with explicit responsibility, postconditions, invariants and state preservation on rejection.
 - Require material negative-path ambiguities or exclusions to be resolved or explicitly agreed before claiming conformance. Distinguish invalid predicate fixtures from verification of actual implementation rejection.
 - Reassess existing contracts and requirement Implementation status against applicable acceptance evidence. The method remains iterative and tool-independent; no new tool, mandatory DSL, formal method or project-wide gate is introduced.

@@ -1,5 +1,11 @@
 # Progress log
 
+## 2026-12-30 — Functional iteration prompt
+
+- Document the recurring prompt structure used in micro-social iterations in `templates/functional-iteration.md`. Separate permanent framework instructions from project-specific scope, tooling and delivery choices. Include v0.3 behavioral coverage and a short invocation example. No methodology change or version increment.
+
+---
+
 ## 2026-12-30 — v0.3 behavioral coverage and contract boundaries
 
 - Human approved tightening the framework after reviewing micro-social: `scheduleEvent` assumes admissible future instants rather than rejecting invalid ones. Earlier bounded contracts explicitly excluded invalid-input outcomes; the finding is a methodology coverage gap, not an unauthorized implementation deviation.
