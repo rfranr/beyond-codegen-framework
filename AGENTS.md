@@ -2,7 +2,7 @@
 
 ## Scope and authority
 
-These rules apply throughout the repository. The framework is experimental. The human maintainer is the decision authority for methodology, scope, functional decisions, architecture, phase transitions and acceptance criteria.
+These rules apply throughout the repository. The framework is experimental. The human maintainer is the decision authority for methodology, scope, functional decisions, architecture, implementation-readiness decisions and acceptance criteria.
 
 - Read README.md, PROGRESS.md, CHANGELOG.md and relevant activity and experiment records before starting work.
 - Limit framework work to top-down software development starting from functional definition. Business discovery, market research and commercial validation are separate responsibilities.
@@ -25,7 +25,7 @@ These rules apply throughout the repository. The framework is experimental. The 
 
 ## Implementation and evolution
 
-- Implement only once the problem is sufficiently modeled and the relevant acceptance criteria are agreed.
+- Implement only behavior that is sufficiently modeled and has agreed relevant acceptance criteria. Do not treat the activities as sequential project-wide gates; unresolved questions outside the affected scope may remain open.
 - Do not introduce behavior, change functional semantics or remove requirements solely at the implementation layer.
 - For functional additions, modifications or removals, first assess impact on the functional definition, then on linked specifications, models, tests, optional formal artifacts and implementation. Update or retire affected artifacts and rerun relevant checks.
 - Record any deviations and unresolved inconsistencies. Do not claim conformance without evidence.

@@ -1,5 +1,15 @@
 # Progress log
 
+## 2026-12-30 — Experiment status synchronization and non-waterfall clarification
+
+- Experiment 001 is tracked in [micro-social](https://github.com/rfranr/micro-social). Its v1.0 functional analysis baseline includes accepted decisions, functional requirements, business rules, candidate scenarios and conceptual domain models. Structured specification and derived verification artifacts are not yet established; the first proof-of-concept scope and readiness criteria remain open.
+- Clarify the agreed iterative approach: activities can overlap and feed back into earlier artifacts. Readiness applies to behavior being implemented, not to the completion of every activity or open question across the project. Material ambiguities affecting that behavior must be addressed; unrelated questions may remain open.
+- Keep formal specifications optional and human-approved. No functional decisions, DSL, architecture or detailed readiness gate were adopted in this documentation correction.
+
+The earlier experiment status below is historical and superseded by this synchronization.
+
+---
+
 ## 2026-12-30 — Scope correction and top-down baseline
 
 **Status:** v0.2 provisional; development framework scope agreed, detailed methodology not yet validated.

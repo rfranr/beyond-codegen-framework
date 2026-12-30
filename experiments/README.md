@@ -8,4 +8,4 @@ For each experiment, record an identifier, objective, framework version, status,
 
 | ID | Experiment | Framework | Status |
 | --- | --- | --- | --- |
-| 001 | [Social Microcommunities](001-social-microcommunities/) | v0.2 provisional | Awaiting functional definition |
+| 001 | [Social Microcommunities](001-social-microcommunities/) | v0.2 provisional | Functional baseline recorded; problem modeling in progress |

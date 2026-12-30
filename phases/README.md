@@ -15,7 +15,8 @@ This directory will contain reusable activity contracts. The top-down scope is a
 - Functional definition is the starting point.
 - Structured specification and domain modeling may be developed before, during or after one another as clarity emerges.
 - Verification artifact derivation and consistency checking may reveal gaps requiring revisions to earlier artifacts.
-- Implementation begins only once the problem is sufficiently modeled according to agreed readiness criteria.
+- Activities may overlap, repeat and feed back into one another; the identifiers are not sequential project-wide phase gates.
+- Implementation of a functional scope begins only once its behavior is sufficiently modeled according to agreed readiness criteria. Open questions that do not affect that scope need not block progress.
 - Evolution re-enters the process at the functional definition, with change impact carried down to affected specifications, models, verification artifacts and implementation.
 
 Technical verification is cross-cutting. Formal methods are optional. Business discovery and product viability validation are outside this development process; framework retrospectives are a separate maintenance activity.

@@ -1,12 +1,13 @@
 # Experiment 001 — Social Microcommunities
 
-- **Status:** Awaiting functional definition.
+- **Status:** Functional analysis baseline recorded; problem modeling in progress.
 - **Framework:** v0.2 provisional.
 - **Start record:** 2026-12-30.
+- **Experiment repository:** [rfranr/micro-social](https://github.com/rfranr/micro-social).
 
 ## Context
 
-The initial project concept is to aggregate real-world events and enable small communities around them. This is context only, not an approved functional specification. Business discovery, competitor research and commercial viability belong to a separate responsibility outside this framework.
+The initial project concept is to aggregate real-world events and enable small communities around them. The linked experiment repository now records a functional analysis baseline with accepted decisions distinguished from derived or proposed behavior and unresolved questions. Business discovery, competitor research and commercial viability belong to a separate responsibility outside this framework.
 
 ## Engineering experiment objectives
 
@@ -20,11 +21,13 @@ The initial project concept is to aggregate real-world events and enable small c
 
 ## Current status
 
-No approved functional specification, structured specification, domain model, implementation or conformance evidence has been recorded here. No DSL, model format, architecture, technology stack or formal verification technique has been selected.
+The [micro-social v1.0 functional analysis baseline](https://github.com/rfranr/micro-social/blob/93d1ec568b0c9f23950e07c84181ded57435ace9/README.md) contains 19 functional requirements, 27 business rules, 12 candidate scenarios and 7 decision records, with statuses distinguishing accepted from derived or proposed content. Conceptual domain models, relationships, policies and lifecycles are also recorded. The [open questions](https://github.com/rfranr/micro-social/blob/main/discovery/open-questions.md) include the scope and acceptance criteria of the first proof of concept.
 
-## Next proposed activity
+The functional definition and domain modeling activities are therefore already underway. The structured representation, bidirectional functional-to-specification mapping, derived test specifications, optional formal specifications, implementation and conformance evidence are not yet established. No DSL, architecture, technology stack or formal technique has been selected. The baseline does not imply implementation readiness.
 
-Document the functional definition for the chosen software scope. Identify ambiguities and unresolved functional decisions before selecting a structured representation. Establish how the functional definition and that representation will be linked; develop the domain models as the specification evolves.
+## Next proposed activities
+
+Continue refining the functional definition and domain models while experimenting with a traceable DSL or equivalent structured representation. Identify a coherent functional scope for the first proof of concept and the open questions relevant to it. Modeling and verification can uncover new questions and feed back into the functional definition; unrelated unresolved questions need not block these activities. Implementation of affected behavior remains subject to sufficient modeling and agreed acceptance criteria. No project-wide sequential phase gate or new artifact format has been adopted.
 
 ## Framework feedback
 
