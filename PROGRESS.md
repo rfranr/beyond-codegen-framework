@@ -1,5 +1,13 @@
 # Progress log
 
+## 2026-12-30 — Operational entry point and context efficiency
+
+- Review four micro-social agent session logs: 54–94 model calls per session, approximately 1.75–5.91 million cached input tokens and 57–112k peak input context. One session retained prior RF-012 context into RF-011. Repeated project documentation reads and verbose verification outputs were observed; framework reads alone do not explain the growth.
+- Make `agents/README.md` the tool-independent entry point and shorten the iteration template. Scope repository reads, prefer one session per bounded slice and concise verification outputs, without reducing applicable coverage or traceability evidence. No new dependency or methodology version.
+- Next experiment: repeat a bounded iteration with the new entry point and compare session token counts, calls, context peak and actual conformance evidence. Logs differ in scope/model; quota or cost savings from this policy are not yet established. Raw session logs are not included.
+
+---
+
 ## 2026-12-30 — Functional iteration prompt
 
 - Document the recurring prompt structure used in micro-social iterations in `templates/functional-iteration.md`. Separate permanent framework instructions from project-specific scope, tooling and delivery choices. Include v0.3 behavioral coverage and a short invocation example. No methodology change or version increment.

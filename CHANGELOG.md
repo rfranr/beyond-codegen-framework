@@ -4,6 +4,8 @@ Framework changes are recorded here. Experiment-specific updates belong in the c
 
 ## v0.3 — 2026-12-30
 
+- Operational documentation: make `agents/README.md` the compact entry point, simplify the functional iteration prompt, and introduce provisional context-efficiency guidance (scoped reads, fresh sessions per slice, concise verification output). Existing verification and human approval rules remain unchanged; no methodology version increment or new tooling.
+
 - Documentation addition: reusable functional iteration prompt derived from micro-social. No new methodology rule or version increment.
 
 - Adopt scope-specific behavioral coverage: valid and invalid paths, boundary cases, preconditions with explicit responsibility, postconditions, invariants and state preservation on rejection.

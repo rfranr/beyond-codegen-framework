@@ -4,7 +4,8 @@
 
 These rules apply throughout the repository. The framework is experimental. The human maintainer is the decision authority for methodology, scope, functional decisions, architecture, implementation-readiness decisions and acceptance criteria.
 
-- Read README.md, PROGRESS.md, CHANGELOG.md and relevant activity and experiment records before starting work.
+- For maintenance of this framework repository, read README.md, PROGRESS.md, CHANGELOG.md and relevant activity and experiment records before starting work.
+- For a product functional iteration, use [agents/README.md](agents/README.md) as the compact operational entry point at the agreed revision; consult only relevant additional materials. Do not preload framework maintenance history.
 - Limit framework work to top-down software development starting from functional definition. Business discovery, market research and commercial validation are separate responsibilities.
 - Treat confirmed human decisions as authoritative. Proposals are not approvals.
 - Do not silently expand scope, modify the conceptual process, mandate a DSL, language, tool, architecture or formal technique, or introduce functional behavior without explicit human approval.

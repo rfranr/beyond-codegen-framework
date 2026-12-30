@@ -11,23 +11,10 @@ Work branch: <branch name> from <base ref>
 
 Address <requirement IDs and bounded functional objective>.
 
-Read the referenced framework and existing project instructions.
-Review the authoritative requirements, related rules, accepted
-decisions, existing models, specifications and relevant open questions.
-
-Follow the framework's iterative workflow:
-- Clarify functional behavior and material ambiguities; obtain human
-  approval before adopting unresolved semantics or expanding scope.
-- Reuse or refine structured specifications and domain models together.
-- Derive executable acceptance checks from the agreed specification,
-  including applicable valid, invalid and boundary cases, preconditions
-  and their guarantors, postconditions, invariants and rejection frames.
-- Assess existing implementation before changing it; implement only
-  what is missing and verify actual implementation behavior independently
-  where practicable.
-- Preserve bidirectional traceability, prior behavior and regressions.
-- Update authoritative Implementation metadata from verification evidence;
-  preserve functional approval and record unverified assumptions.
+Follow agents/README.md at the referenced framework revision.
+Read the existing project instructions and only the relevant artifacts.
+Apply the functional iteration, approval, verification and context rules
+in that entry point.
 
 Use existing project tooling and conventions:
 <existing DSLs, test commands, approved tools and project-specific rules>
@@ -52,7 +39,7 @@ When the project already declares the framework reference, template, tooling and
 
 ```text
 Address RF-015 using Beyond Codegen Framework v0.3.
-Follow the functional-iteration template.
+Follow agents/README.md at the approved framework revision.
 Create feature/hierarchical-ownership from main.
 ```
 
