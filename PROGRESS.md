@@ -1,5 +1,11 @@
 # Progress log
 
+## 2026-12-30 — Requirement implementation status
+
+- Record the minimal per-requirement Implementation convention (Pending, Partial, Implemented), separate from functional approval. Complete implementation requires traceable acceptance evidence; partial scope or incomplete verification remains Partial. Keep the field in the authoritative requirement, without a new register or tooling.
+
+---
+
 ## 2026-12-30 — Structured functional specification feasibility reviewed
 
 - Review [micro-social experiment fde5240](https://github.com/rfranr/micro-social/blob/fde52404b856d43381cebfdda9a23a6dc4260baf/experiments/structured-functional-specification/REPORT.md): four artifacts (80 lines), two Gherkin scenarios parsed, five CEL transition cases evaluated and eight bidirectional StrictDoc relationships checked according to the report. Source and requirements reviewed; execution not independently repeated.
