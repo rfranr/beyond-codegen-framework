@@ -6,6 +6,7 @@ Framework changes are recorded here. Experiment-specific updates belong in the c
 
 Documentation clarification (2026-12-30): explicitly distinguish iterative, overlapping activities from sequential project-wide gates. Readiness concerns the behavior being implemented, without requiring unrelated open questions to be closed. Formal specification remains optional; detailed readiness criteria are still provisional.
 
+- Illustrate the agreed non-waterfall development flow with a Mermaid diagram in the README; no methodological changes.
 - Correct the scope to top-down software development beginning with functional definition.
 - Replace the broad product lifecycle with functional definition, problem modeling, verification artifact derivation, implementation/conformance and iterative evolution.
 - Explicitly make domain modeling and structured specification interdependent rather than sequential.

@@ -1,5 +1,11 @@
 # Progress log
 
+## 2026-12-30 — Conceptual flow diagram
+
+- Add a Mermaid diagram to the README to visualize the agreed iterative development flow, including feedback, optional formal specification and implementation conformance. The arrows do not prescribe a project-wide sequence; no new methodology or readiness criteria were adopted.
+
+---
+
 ## 2026-12-30 — Experiment status synchronization and non-waterfall clarification
 
 - Experiment 001 is tracked in [micro-social](https://github.com/rfranr/micro-social). Its v1.0 functional analysis baseline includes accepted decisions, functional requirements, business rules, candidate scenarios and conceptual domain models. Structured specification and derived verification artifacts are not yet established; the first proof-of-concept scope and readiness criteria remain open.

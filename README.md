@@ -28,6 +28,25 @@ The framework begins with the **functional definition** of the software to be de
 
 Domain modeling and structured specification are mutually informing activities, not a strictly ordered sequence. Verification is a cross-cutting responsibility rather than a final standalone phase. Formal specification is optional and justified by the problem. The framework is iterative, not a one-pass waterfall process. The listed activities are not project-wide sequential phases: they may overlap, repeat and feed back into one another. Implementation readiness concerns the functional scope being implemented; unrelated open questions need not prevent progress. The exact criteria for sufficient modeling and readiness remain subject to human agreement.
 
+### Conceptual flow
+
+```mermaid
+flowchart TD
+    F[Functional definition] <--> S[Structured specification / DSL]
+    F <--> M[Domain models]
+    S <--> M
+    S <--> T[Test specifications]
+    S <-.-> V[Optional formal specification]
+    S --> I[Implementation]
+    T --> I
+    I --> C[Conformance verification]
+    T --> C
+    V -.-> C
+    C -->|Feedback and refinement| F
+```
+
+Arrows express relationships, derivation and feedback, not mandatory completion order. Dashed arrows denote optional formal specification. Implementation is scoped to sufficiently modeled behavior with agreed acceptance criteria; verification and feedback occur throughout development. Functional additions, modifications and removals re-enter at the functional definition.
+
 ## Traceability
 
 The central relationship is between the functional definition and its structured representation. The other artifacts should preserve an explicit, navigable chain back to that definition, in both directions.
