@@ -23,11 +23,28 @@ The initial project concept is to aggregate real-world events and enable small c
 
 The [micro-social v1.0 functional analysis baseline](https://github.com/rfranr/micro-social/blob/93d1ec568b0c9f23950e07c84181ded57435ace9/README.md) contains 19 functional requirements, 27 business rules, 12 candidate scenarios and 7 decision records, with statuses distinguishing accepted from derived or proposed content. Conceptual domain models, relationships, policies and lifecycles are also recorded. The [open questions](https://github.com/rfranr/micro-social/blob/main/discovery/open-questions.md) include the scope and acceptance criteria of the first proof of concept.
 
-The functional definition and domain modeling activities are underway. A [minimal StrictDoc feasibility experiment](https://github.com/rfranr/beyond-codegen-framework/blob/a223d425b954d7372ad39427d4a3d3b26e2e60a3/experiments/strictdoc.md) has reported bidirectional Markdown-to-Quint range links. StrictDoc is now the first provisional traceability candidate; the actual functional-to-DSL mapping for micro-social, change-impact workflow, derived tests, implementation and conformance evidence remain to be established. No DSL, architecture, technology stack or formal technique has been selected. The baseline does not imply implementation readiness.
+The functional definition and domain modeling activities are underway. A [minimal StrictDoc feasibility experiment](https://github.com/rfranr/beyond-codegen-framework/blob/a223d425b954d7372ad39427d4a3d3b26e2e60a3/experiments/strictdoc.md) has reported bidirectional Markdown-to-Quint range links. StrictDoc is now the first provisional traceability candidate; and a [structured functional specification experiment](https://github.com/rfranr/micro-social/tree/fde52404b856d43381cebfdda9a23a6dc4260baf/experiments/structured-functional-specification) has now explored Gherkin and YAML + CEL for RF-014, RN-009, RN-012 and DD-003.
+
+**Reviewed result:** the isolated experiment adds four artifacts (80 lines) and a 39-line report, with no modification to the functional baseline. Two Gherkin scenarios were parsed, five supplied CEL transition cases were evaluated (including invalid states), and eight StrictDoc relationships were checked in generated HTML, as reported by the experiment. Review of the commit and original requirements found the scoped intersection and preservation constraints consistent; the tools were not independently rerun. The examples describe suspension and restoration, while CEL checks general postconditions at each non-root node in an assumed valid hierarchy. No automated semantic synchronization, application tests or exhaustive verification were demonstrated.
+
+Gherkin and YAML + CEL are complementary provisional candidates, alongside StrictDoc for traceability. No mandatory DSL, runtime, architecture or formal technique has been selected. The baseline does not imply implementation readiness.
 
 ## Next proposed activities
 
-Select one functional slice and represent it in the simplest suitable functional DSL or equivalent structured specification, then exercise direct traceability with StrictDoc. Refine the functional definition and domain models as needed. Derive tests and consider formal modeling only if the behavior requires it; the Quint traceability fixture does not select Quint as the functional DSL. Identify a coherent functional scope for the first proof of concept and the open questions relevant to it. Modeling and verification can uncover new questions and feed back into the functional definition; unrelated unresolved questions need not block these activities. Implementation of affected behavior remains subject to sufficient modeling and agreed acceptance criteria. No project-wide sequential phase gate or new artifact format has been adopted.
+Continue with one real functional slice, starting from the authoritative functional definition and domain models. Use Gherkin for scenarios and CEL for general rules only where they add value; use StrictDoc provisionally for traceability. Derive acceptance tests and consider Quint only if formal verification is justified. Identify open functional questions that affect the selected behavior before implementing it; unrelated questions may remain open. No project-wide gate or new infrastructure is required.
+
+## Remaining verification
+
+| Open question | Minimal verification |
+| --- | --- |
+| Authoritative functional documents | Link DSL artifacts directly to original requirements, without copying their text. Avoid maintaining the same scenario in both Markdown and Gherkin. |
+| Navigation and IDE independence | Follow links in both directions in actual exported HTML; verify a low-friction editor workflow without making an IDE a dependency. |
+| Traceability overhead and granularity | Measure the annotation burden on a real slice; where useful, link to individual scenarios or constraints rather than the same whole artifact. |
+| Change impact in both directions | Modify a requirement and then a DSL/model independently; verify that affected links are identified for human review, including broken or removed references. Try Git comparison against a reviewed baseline before adding tooling. |
+| Semantic consistency | Check that changed requirements, scenarios and constraints still agree; demonstrate a deliberately inconsistent case. Manual review is the fallback; valid links and passing sample expressions are not proof of agreement. |
+| Derived verification | Derive and run acceptance tests for the modeled slice; distinguish Gherkin syntax parsing and CEL sample evaluation from implementation conformance. |
+
+These are open framework experiments, not prerequisites for all modeling. Keep manual traceability and impact review for the affected slice until a minimal automated mechanism is justified. Do not implement behavior whose functional semantics or acceptance criteria remain materially unresolved; unrelated framework and project questions need not block progress.
 
 ## Framework feedback
 
