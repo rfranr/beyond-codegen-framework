@@ -1,5 +1,11 @@
 # Progress log
 
+## 2026-12-30 — Consolidate agent invocation
+
+- Remove `templates/functional-iteration.md`, superseding the earlier prompt template. Keep the minimal invocation in `agents/README.md`, with templates reserved for reusable development artifacts. No workflow or verification changes.
+
+---
+
 ## 2026-12-30 — Operational entry point and context efficiency
 
 - Review four micro-social agent session logs: 54–94 model calls per session, approximately 1.75–5.91 million cached input tokens and 57–112k peak input context. One session retained prior RF-012 context into RF-011. Repeated project documentation reads and verbose verification outputs were observed; framework reads alone do not explain the growth.

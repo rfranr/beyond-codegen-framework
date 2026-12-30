@@ -6,6 +6,16 @@ Use this document to execute one bounded functional iteration at the specified f
 
 Specify the project, requirement ID(s), bounded objective, framework revision and work branch/base. Project instructions supply existing tooling and commands. Reuse an available framework checkout or read this file at the requested revision; do not clone or search for the entire repository when the file is already accessible. If the requested revision cannot be accessed, ask instead of claiming conformance.
 
+When the project and framework checkout are already available, a minimal invocation is enough (example from the project directory):
+
+```text
+Implement RF-006.
+Follow ../beyond-codegen-framework/agents/README.md.
+Create feature/social-space-participation from latest main.
+```
+
+Use the agreed local framework revision; specify it explicitly if the checkout is not controlled. Add only slice-specific constraints when needed.
+
 ## Functional iteration
 
 1. **Review:** check the project instructions, Git state and authoritative requirement; follow directly relevant rules, decisions, open questions, structured specifications, models and tests. Assess existing behavior before changing code. Scope the change and identify impacted artifacts.
