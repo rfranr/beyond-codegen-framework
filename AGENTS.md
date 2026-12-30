@@ -29,6 +29,7 @@ These rules apply throughout the repository. The framework is experimental. The 
 - Do not introduce behavior, change functional semantics or remove requirements solely at the implementation layer.
 - For functional additions, modifications or removals, first assess impact on the functional definition, then on linked specifications, models, tests, optional formal artifacts and implementation. Update or retire affected artifacts and rerun relevant checks.
 - Record any deviations and unresolved inconsistencies. Do not claim conformance without evidence.
+- Maintain the requirement's separate `Implementation` field (Pending, Partial, Implemented) in its authoritative source. Set Implemented only when all accepted behavior is implemented and applicable acceptance checks have passed with traceable evidence. Reassess after relevant changes; do not alter functional approval or create a separate progress register for this purpose.
 
 ## Execution
 
