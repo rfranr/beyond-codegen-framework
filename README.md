@@ -47,6 +47,18 @@ flowchart TD
 
 Arrows express relationships, derivation and feedback, not mandatory completion order. Dashed arrows denote optional formal specification. Implementation is scoped to sufficiently modeled behavior with agreed acceptance criteria; verification and feedback occur throughout development. Functional additions, modifications and removals re-enter at the functional definition.
 
+### Requirement implementation status
+
+Record `Implementation` alongside the existing functional approval status in the authoritative requirement, without a separate progress register. For Markdown, use one field such as `**Implementation**: Pending`.
+
+| Implementation | Meaning |
+| --- | --- |
+| Pending | No implementation of the requirement's behavior. |
+| Partial | Some behavior is implemented, or full acceptance has not yet been verified. |
+| Implemented | All accepted behavior is implemented and the applicable acceptance checks have passed, with traceable evidence. |
+
+Functional approval (`Accepted`, `Derived`, `Proposed`, or equivalent) is independent of implementation progress. Modeling, linked specifications and passing syntax checks do not establish implementation. Update the implementation field after verification; reassess it when the requirement, implementation or acceptance criteria change. An agent must not change functional approval or declare complete implementation without supporting evidence. This convention tracks progress per requirement, not a project-wide phase gate.
+
 ## Traceability
 
 The central relationship is between the functional definition and its structured representation. The other artifacts should preserve an explicit, navigable chain back to that definition, in both directions.
