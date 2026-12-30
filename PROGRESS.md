@@ -1,5 +1,14 @@
 # Progress log
 
+## 2026-12-30 — First traceability candidate and lightweight modeling
+
+- Record StrictDoc as the first provisional traceability candidate, not an adopted dependency. Its [minimal experiment](https://github.com/rfranr/beyond-codegen-framework/blob/a223d425b954d7372ad39427d4a3d3b26e2e60a3/experiments/strictdoc.md) reported direct bidirectional Markdown-to-Quint range links; model changes were not detected as impact warnings, and semantic consistency was not established.
+- Retain the [OpenFastTrace evaluation](https://github.com/rfranr/micro-social/blob/fae3467aecfc5e315729cd2cff74c78c240b214f/experiments/openfasttrace/RESULTS.md) as evidence; its stock CLI did not import Quint and same-revision edits were not detected. Do not extend it at this stage.
+- For the next functional slice, start with a lightweight DSL or equivalent structured representation, develop domain models alongside it, derive tests, and introduce formal models only where justified. Quint was used to test traceability, not selected as the functional DSL.
+- Keep change detection and impact review separate from navigation if needed; Git-based comparison is a candidate complement. No new tool, DSL, architecture, detailed readiness gate or automatic consistency mechanism is adopted.
+
+---
+
 ## 2026-12-30 — Conceptual flow diagram
 
 - Add a Mermaid diagram to the README to visualize the agreed iterative development flow, including feedback, optional formal specification and implementation conformance. The arrows do not prescribe a project-wide sequence; no new methodology or readiness criteria were adopted.
