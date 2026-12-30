@@ -6,6 +6,7 @@ Framework changes are recorded here. Experiment-specific updates belong in the c
 
 Documentation clarification (2026-12-30): explicitly distinguish iterative, overlapping activities from sequential project-wide gates. Readiness concerns the behavior being implemented, without requiring unrelated open questions to be closed. Formal specification remains optional; detailed readiness criteria are still provisional.
 
+- Register StrictDoc as the first provisional traceability candidate; preserve tool/IDE independence and document the outstanding change-impact limitations. Clarify that a lightweight functional DSL precedes optional formal refinement; no DSL or mandatory tool is adopted.
 - Illustrate the agreed non-waterfall development flow with a Mermaid diagram in the README; no methodological changes.
 - Correct the scope to top-down software development beginning with functional definition.
 - Replace the broad product lifecycle with functional definition, problem modeling, verification artifact derivation, implementation/conformance and iterative evolution.
