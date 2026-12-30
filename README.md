@@ -73,7 +73,20 @@ The [minimal StrictDoc 0.33.1 experiment](https://github.com/rfranr/beyond-codeg
 
 Keep traceability independent of the DSL and IDE. Treat content-change detection and impact review as separate responsibilities: Git-based comparison against a reviewed baseline is a possible minimal complement, not yet validated. Changes to either endpoint must trigger review of affected relationships; valid links alone do not prove semantic agreement.
 
-The next practical step is to model one functional slice with a lightweight structured specification and try the traceability workflow. Formal modeling is optional and deferred until justified. Avoid new infrastructure or integrations until a concrete need is demonstrated.
+### Structured specification candidates (provisional)
+
+The [bounded micro-social experiment](https://github.com/rfranr/micro-social/blob/fde52404b856d43381cebfdda9a23a6dc4260baf/experiments/structured-functional-specification/REPORT.md) evaluated Gherkin and YAML + CEL with StrictDoc against hierarchical capability composition. The approaches are complementary, not mandatory layers.
+
+| Candidate | Responsibility | Status |
+| --- | --- | --- |
+| StrictDoc | Bidirectional requirement-to-artifact navigation | Provisional; exported HTML links inspected |
+| Gherkin | Functional use cases and concrete behavioral scenarios | Provisional; parsed, not executed |
+| YAML + CEL | General rules and constraints expressed as executable predicates | Provisional; sample states evaluated |
+| Quint | Formal modeling and verification when justified | Optional; not the default functional DSL |
+
+Use only the representations that add value to the selected functional slice. Gherkin does not require Cucumber or step bindings at the modeling stage; CEL evaluation is not formal verification of the full system. Keep authoritative requirements and scenarios in a single place.
+
+Proceed with real functional slices using these candidates where useful. The [remaining verification questions](experiments/001-social-microcommunities/README.md#remaining-verification) are not project-wide blockers; review affected links and semantics manually until a minimal change-impact workflow is validated. Do not introduce new infrastructure without a demonstrated need. Formal modeling remains optional and implementation requires sufficiently modeled behavior and agreed acceptance criteria.
 
 ## Repository organization
 
@@ -89,7 +102,7 @@ The next practical step is to model one functional slice with a lightweight stru
 
 ## First experiment
 
-[Experiment 001 — Social Microcommunities](experiments/001-social-microcommunities/) is the first proposed application of the framework. Its business viability is outside this repository's scope. Development work begins from its functional definition. The experiment repository [micro-social](https://github.com/rfranr/micro-social) already records a functional analysis baseline and conceptual domain models; structured specification work is still pending.
+[Experiment 001 — Social Microcommunities](experiments/001-social-microcommunities/) is the first proposed application of the framework. Its business viability is outside this repository's scope. Development work begins from its functional definition. The experiment repository [micro-social](https://github.com/rfranr/micro-social) already records a functional analysis baseline and conceptual domain models; a bounded structured specification feasibility experiment has been reviewed; integration with the original functional documents and derived tests remain pending.
 
 ## Related project
 
