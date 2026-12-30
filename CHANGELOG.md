@@ -6,6 +6,7 @@ Framework changes are recorded here. Experiment-specific updates belong in the c
 
 Documentation clarification (2026-12-30): explicitly distinguish iterative, overlapping activities from sequential project-wide gates. Readiness concerns the behavior being implemented, without requiring unrelated open questions to be closed. Formal specification remains optional; detailed readiness criteria are still provisional.
 
+- Record Gherkin and YAML + CEL as complementary provisional structured specification candidates after the bounded micro-social experiment. Document the outstanding navigation, duplication, annotation, change-impact and semantic verification checks; no mandatory stack or new methodology gate is adopted.
 - Register StrictDoc as the first provisional traceability candidate; preserve tool/IDE independence and document the outstanding change-impact limitations. Clarify that a lightweight functional DSL precedes optional formal refinement; no DSL or mandatory tool is adopted.
 - Illustrate the agreed non-waterfall development flow with a Mermaid diagram in the README; no methodological changes.
 - Correct the scope to top-down software development beginning with functional definition.
